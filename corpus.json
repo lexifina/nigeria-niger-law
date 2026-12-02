@@ -1,0 +1,21 @@
+{
+ "corpus": "ng/niger/acts",
+ "path": "nigeria/niger/acts",
+ "acts": 1,
+ "future_branch": "future",
+ "publisher": "Niger State Government",
+ "name": "Niger State",
+ "code": "NG-NI",
+ "language": "en",
+ "coverage": "1 acts, 1 dated versions from 2022-06-23 to 2022-06-23; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2022-06-23",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Niger State Government.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
